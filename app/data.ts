@@ -86,9 +86,9 @@ export const clientFeatures = [
 export const launcherDownload = {
   ready: true,
   url: "https://github.com/rylofficalacc-prog/booger-launcher/releases/latest/download/BoogerInstaller.exe",
-  version: "2.6",
-  size: "162.4 MB",
-  releaseDate: "Thursday, November 26",
+  version: "2.7",
+  size: "162.6 MB",
+  releaseDate: "Friday, December 4",
 };
 
 export const DISCORD_INVITE_CODE = "5HxHgKdfMu";
