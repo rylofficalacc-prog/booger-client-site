@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "version": "V28.9.0",
+      "title": "Dances from real videos",
+      "tag": "EMOTE",
+      "color": "pink",
+      "date": "2026-12-04",
+      "text": "Four new emotes copied move for move from dance videos, each with its own beat, plus stronger FPS presets.",
+      "changes": [
+        "Turn Around, Point & Swing, Knee Kick and Dapper: copied from real dance videos with body tracking",
+        "Each new emote plays its own note-block beat in time with the dance (Emotes > Emote Music to turn it off)",
+        "Extreme FPS, Competitive and Balanced presets now also turn off VSync and the FPS cap and lower render distance",
+        "Full FPS in menus and when idle (Dynamic FPS), instead of Minecraft dropping to 60, 30 or 10",
+        "The minimap was removed"
+      ]
+    },
+    {
       "version": "Launcher 2.6",
       "title": "A new look for the launcher",
       "tag": "LAUNCHER",

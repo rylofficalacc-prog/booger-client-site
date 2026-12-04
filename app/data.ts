@@ -58,8 +58,11 @@ export const menuShots = [
 ];
 
 export const emotes = [
-  "Twerk", "Wave", "Dab", "T-Pose", "Floss", "Clap", "Salute", "Zombie", "Backflip", "Spin",
-  "Jumping Jacks", "Bow", "Headbang", "Cheer", "Sit", "Facepalm", "Robot", "Shrug", "Groove",
+  "Twerk", "Wave", "Dab", "T-Pose", "Floss", "Clap", "Salute", "Zombie",
+  "Backflip", "Spin", "Jumping Jacks", "Bow", "Headbang", "Cheer", "Sit", "Facepalm",
+  "Robot", "Shrug", "Groove", "Slime Bounce", "Air Guitar", "Laugh", "Point", "Thinking",
+  "Victory", "High Five", "Fist Bump", "Ghost Float", "Spooky Scare", "Trick-or-Treat", "Scare", "Conga",
+  "Wave Line", "Eat Guava", "Turn Around", "Point & Swing", "Knee Kick", "Dapper",
 ];
 
 export const looks = [
