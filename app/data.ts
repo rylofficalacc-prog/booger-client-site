@@ -122,7 +122,6 @@ export const roadmap: { status: "Done" | "In Progress" | "Planned"; color: strin
   ] },
   { status: "Planned", color: "#26bdf2", items: [
     { title: "Friends list", desc: "See when your friends are online." },
-    { title: "Minimap", desc: "A small map in the corner." },
     { title: "See other players' cosmetics", desc: "Your cosmetics and emotes visible to other Booger Client users." },
     { title: "More cosmetics and emotes", desc: "Based on what the community asks for." },
   ] },
