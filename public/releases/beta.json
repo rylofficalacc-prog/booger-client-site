@@ -1,13 +1,13 @@
 {
   "channel": "beta",
-  "boogerVersion": "28.9.0",
+  "boogerVersion": "28.10.0",
   "minecraftVersion": "1.21.11",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
-  "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.9.0/boogerclient-28.9.0%2Bmc1.21.11.jar",
-  "clientSha256": "3958e8946c325653d792daaa134dce28bc1cf33e86ca28f2b70381d07f3a1cbb",
-  "released": "2026-12-04",
-  "notes": "Dances from real videos: Turn Around, Point & Swing, Knee Kick and Dapper, copied move for move with body tracking, each with its own beat. Stronger FPS presets, full FPS in menus, and the minimap is gone.",
+  "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.10.0/boogerclient-28.10.0%2Bmc1.21.11.jar",
+  "clientSha256": "cf56d66d4ea2839bd92c7c7a1b8bfd5e68716b350d520345f36d1ff6f2b24383",
+  "released": "2026-12-25",
+  "notes": "All-new menus on Minecraft 1.21.11: a moving cave with wooden signs, a portal ride when you join, and new Mods, Cosmetics and Emotes pages.",
   "builds": [
     {
       "minecraftVersion": "26.3",
@@ -48,8 +48,8 @@
       "minecraftVersion": "1.21.11",
       "fabricLoaderVersion": "0.19.5",
       "javaVersion": 21,
-      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.9.0/boogerclient-28.9.0%2Bmc1.21.11.jar",
-      "clientSha256": "3958e8946c325653d792daaa134dce28bc1cf33e86ca28f2b70381d07f3a1cbb"
+      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.10.0/boogerclient-28.10.0%2Bmc1.21.11.jar",
+      "clientSha256": "cf56d66d4ea2839bd92c7c7a1b8bfd5e68716b350d520345f36d1ff6f2b24383"
     }
   ]
 }
