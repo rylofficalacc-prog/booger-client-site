@@ -1,55 +1,55 @@
 {
   "channel": "beta",
-  "boogerVersion": "28.10.0",
+  "boogerVersion": "28.11.0",
   "minecraftVersion": "1.21.11",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
-  "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.10.0/boogerclient-28.10.0%2Bmc1.21.11.jar",
-  "clientSha256": "cf56d66d4ea2839bd92c7c7a1b8bfd5e68716b350d520345f36d1ff6f2b24383",
+  "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.11.0/boogerclient-28.11.0%2Bmc1.21.11.jar",
+  "clientSha256": "4d25add2a00035ec17b47b58e06bcb3b80f4771f8b7e02c9f064789af5ddfe62",
   "released": "2026-12-25",
-  "notes": "All-new menus on Minecraft 1.21.11: a moving cave with wooden signs, a portal ride when you join, and new Mods, Cosmetics and Emotes pages.",
+  "notes": "The new cave menus are now on every version: 26.3, 26.2, 26.1.2, 26.1.1, 26.1 and 1.21.11.",
   "builds": [
     {
       "minecraftVersion": "26.3",
       "fabricLoaderVersion": "0.19.5",
       "javaVersion": 25,
-      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.9.0/boogerclient-28.9.0%2Bmc26.3.jar",
-      "clientSha256": "36e3fb3bf9b660c6dd1a0acae4567ac2c40caf113206b0503f16a826b3f54c82"
+      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.11.0/boogerclient-28.11.0%2Bmc26.3.jar",
+      "clientSha256": "6f0be1dca59b3f094b229ffa561d2dd4eecf934cbf05f1ef89f0453af2b73144"
     },
     {
       "minecraftVersion": "26.2",
       "fabricLoaderVersion": "0.19.5",
       "javaVersion": 25,
-      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.9.0/boogerclient-28.9.0%2Bmc26.2.jar",
-      "clientSha256": "2bc53c1a08bdaa1453f54d35ada3b67013bfedcd171afe254c12e357f9f11c84"
+      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.11.0/boogerclient-28.11.0%2Bmc26.2.jar",
+      "clientSha256": "3c1875c9b48e035c4ee3041a9c70140d7e5b92050646a40f3e5b9f594c1544e4"
     },
     {
       "minecraftVersion": "26.1.2",
       "fabricLoaderVersion": "0.19.5",
       "javaVersion": 25,
-      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.9.0/boogerclient-28.9.0%2Bmc26.1.2.jar",
-      "clientSha256": "be17e8cfb6b3a7ad33aecf4a785e47968df1c9bc2087bedf58a8514a22584844"
+      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.11.0/boogerclient-28.11.0%2Bmc26.1.2.jar",
+      "clientSha256": "2ec27db5d0538744794541daa13d9e575539739bfbd43099f6666807d0295147"
     },
     {
       "minecraftVersion": "26.1.1",
       "fabricLoaderVersion": "0.19.5",
       "javaVersion": 25,
-      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.9.0/boogerclient-28.9.0%2Bmc26.1.1.jar",
-      "clientSha256": "c58781338ae1918b503e2ea026c3eef85132399b7529a79e5a6cff7b66d55195"
+      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.11.0/boogerclient-28.11.0%2Bmc26.1.1.jar",
+      "clientSha256": "585325166bd554af38d3841a7e1dd3e8ee81753929e1398ccc9e7e108e1738e8"
     },
     {
       "minecraftVersion": "26.1",
       "fabricLoaderVersion": "0.19.5",
       "javaVersion": 25,
-      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.9.0/boogerclient-28.9.0%2Bmc26.1.jar",
-      "clientSha256": "943a82e2501f3a95ac7d932028b4fbbe1c178118f84cbcf3905563f537553e0f"
+      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.11.0/boogerclient-28.11.0%2Bmc26.1.jar",
+      "clientSha256": "528670daf26fa21d507b2480c4c344f84013b293dca9483d240012e5c5cff1f4"
     },
     {
       "minecraftVersion": "1.21.11",
       "fabricLoaderVersion": "0.19.5",
       "javaVersion": 21,
-      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.10.0/boogerclient-28.10.0%2Bmc1.21.11.jar",
-      "clientSha256": "cf56d66d4ea2839bd92c7c7a1b8bfd5e68716b350d520345f36d1ff6f2b24383"
+      "clientUrl": "https://github.com/rylofficalacc-prog/booger-client-site/releases/download/client-v28.11.0/boogerclient-28.11.0%2Bmc1.21.11.jar",
+      "clientSha256": "4d25add2a00035ec17b47b58e06bcb3b80f4771f8b7e02c9f064789af5ddfe62"
     }
   ]
 }
