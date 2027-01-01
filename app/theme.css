@@ -58,3 +58,6 @@
 .profileList{list-style:none;margin:0;padding:0;display:grid;gap:8px}.profileList code{color:#d8f5de}
 .profileAch{padding:8px 12px;border-left:3px solid var(--c);background:#1b221d}
 @media(max-width:700px){.profileGrid{grid-template-columns:1fr}.profileCopy{margin-left:0}.profileStats b{font-size:18px}}
+
+.donationGoal{width:100%;margin:26px 0;padding:22px;text-align:left;background:#0d100f;border:1px solid #ffffff1a;border-radius:10px}.donationGoal h3{margin:6px 0 8px}.donationGoal p{margin:0}.donationGoal progress{display:block;width:100%;height:12px;margin:18px 0 10px;appearance:none;-webkit-appearance:none;border:0;border-radius:6px;overflow:hidden;background:#ffffff14}.donationGoal progress::-webkit-progress-bar{background:#ffffff14}.donationGoal progress::-webkit-progress-value{background:#7bfca6}.donationGoal progress::-moz-progress-bar{background:#7bfca6}.donationGoal>span{font-size:12px;color:#a9b0ad}
+@media(max-width:480px){.hauntBrand span{display:none}}

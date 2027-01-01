@@ -8,6 +8,7 @@ export default function Nav() {
       <nav className="hauntNav" aria-label="Main navigation">
         <Link href="/">Intro</Link>
         <a href={DISCORD}>Discord</a>
+        <Link href="/donate">Donate</Link>
         <Link className="hauntNavDownload" href="/download">Download <span aria-hidden="true">↓</span></Link>
       </nav>
     </header>

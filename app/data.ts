@@ -91,6 +91,9 @@ export const launcherDownload = {
   releaseDate: "Friday, December 4",
 };
 
+/** The goal on the Donate page. PayPal does not share totals, so change "raised" by hand. */
+export const donationGoal = { title: "A snowy cave for everyone", target: 50, raised: 0 };
+
 export const DISCORD_INVITE_CODE = "5HxHgKdfMu";
 export const SITE_URL = "https://booger-client-site.vercel.app";
 
